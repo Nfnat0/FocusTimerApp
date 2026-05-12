@@ -6,18 +6,34 @@ struct WatchDurationPickerView: View {
     let selectDuration: (DurationPreset) -> Void
 
     var body: some View {
-        ScrollView(.horizontal) {
-            HStack(spacing: 6) {
-                ForEach(DurationPreset.allCases) { duration in
-                    Button(duration.title) {
-                        selectDuration(duration)
+        VStack(alignment: .leading, spacing: 6) {
+            Text("Block")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+
+            ScrollView(.horizontal) {
+                HStack(spacing: 6) {
+                    ForEach(DurationPreset.allCases) { duration in
+                        durationButton(duration)
                     }
-                    .buttonStyle(.bordered)
-                    .tint(duration == selectedDuration ? .green : .secondary)
-                    .disabled(!isEnabled)
                 }
             }
+            .scrollIndicators(.hidden)
         }
-        .scrollIndicators(.hidden)
+    }
+
+    private func durationButton(_ duration: DurationPreset) -> some View {
+        let isSelected = duration == selectedDuration
+
+        return Button {
+            selectDuration(duration)
+        } label: {
+            Label(duration.title, systemImage: isSelected ? "checkmark.circle.fill" : "circle")
+                .font(.caption)
+        }
+        .buttonStyle(.bordered)
+        .tint(isSelected ? .teal : .secondary)
+        .disabled(!isEnabled)
+        .accessibilityValue(isSelected ? "Selected" : "")
     }
 }

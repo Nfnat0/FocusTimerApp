@@ -17,5 +17,18 @@ struct HistoryView: View {
                 }
             }
         }
+        .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
+        .background {
+            LinearGradient(
+                colors: [
+                    .mint.opacity(0.1),
+                    Color(.systemBackground)
+                ],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+            .ignoresSafeArea()
+        }
     }
 }

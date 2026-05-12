@@ -5,30 +5,60 @@ struct DurationPresetPickerView: View {
     let isEnabled: Bool
     let selectDuration: (DurationPreset) -> Void
 
-    private let columns = [
-        GridItem(.adaptive(minimum: 88), spacing: 10)
-    ]
-
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text("Block Length")
-                .font(.headline)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Label("Block Length", systemImage: "slider.horizontal.3")
+                    .font(.headline)
 
-            LazyVGrid(columns: columns, spacing: 10) {
-                ForEach(DurationPreset.allCases) { duration in
-                    Button(duration.title) {
-                        selectDuration(duration)
-                    }
-                    .buttonStyle(.bordered)
-                    .controlSize(.large)
-                    .tint(duration == selectedDuration ? .green : .secondary)
-                    .disabled(!isEnabled)
-                    .accessibilityHint(isEnabled ? "Selects \(duration.title) focus blocks" : "Stop the current timer before changing block length")
+                Spacer()
+
+                if !isEnabled {
+                    Text("Locked while active")
+                        .font(.callout)
+                        .foregroundStyle(.secondary)
                 }
             }
+
+            ScrollView(.horizontal) {
+                HStack(spacing: 8) {
+                    ForEach(DurationPreset.allCases) { duration in
+                        durationButton(duration)
+                    }
+                }
+            }
+            .scrollIndicators(.hidden)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
-        .background(.background, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
+    }
+
+    private func durationButton(_ duration: DurationPreset) -> some View {
+        let isSelected = duration == selectedDuration
+
+        return Button {
+            selectDuration(duration)
+        } label: {
+            Label(duration.title, systemImage: isSelected ? "checkmark.circle.fill" : "circle")
+                .font(.callout)
+                .padding(.horizontal, 12)
+                .padding(.vertical, 10)
+                .frame(minHeight: 44)
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(isSelected ? .white : .primary)
+        .background {
+            Capsule()
+                .fill(isSelected ? Color.teal : Color.primary.opacity(0.06))
+        }
+        .overlay {
+            Capsule()
+                .stroke(isSelected ? Color.clear : Color.primary.opacity(0.12), lineWidth: 1)
+        }
+        .disabled(!isEnabled)
+        .opacity(isEnabled ? 1 : 0.56)
+        .accessibilityValue(isSelected ? "Selected" : "")
+        .accessibilityHint(isEnabled ? "Selects \(duration.title) focus blocks" : "Stop the current timer before changing block length")
     }
 }

@@ -6,26 +6,29 @@ struct ReportMetricView: View {
     let systemImage: String
 
     var body: some View {
-        HStack(spacing: 14) {
+        HStack(spacing: 12) {
             Image(systemName: systemImage)
-                .font(.title2)
-                .foregroundStyle(.green)
-                .frame(width: 36)
+                .font(.title3)
+                .foregroundStyle(.teal)
+                .frame(width: 28)
                 .accessibilityHidden(true)
 
             VStack(alignment: .leading, spacing: 4) {
                 Text(title)
-                    .font(.headline)
+                    .font(.callout)
+                    .foregroundStyle(.secondary)
 
                 Text(value)
                     .font(.title3.monospacedDigit())
                     .fontWeight(.semibold)
+                    .minimumScaleFactor(0.75)
             }
 
             Spacer()
         }
         .padding()
-        .background(.background, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
         .accessibilityElement(children: .combine)
     }
 }

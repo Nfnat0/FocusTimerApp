@@ -12,6 +12,7 @@ struct WatchStatsView: View {
         }
         .font(.caption)
         .foregroundStyle(.secondary)
+        .padding(.horizontal, 4)
         .accessibilityElement(children: .combine)
     }
 }

@@ -6,8 +6,16 @@ struct WatchContentView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(spacing: 12) {
+                VStack(spacing: 10) {
                     WatchTimerHeaderView(snapshot: model.snapshot, now: model.now)
+
+                    WatchControlsView(
+                        status: model.snapshot.status,
+                        start: model.start,
+                        pause: model.pause,
+                        resume: model.resume,
+                        stop: model.stop
+                    )
 
                     WatchStatsView(
                         completedBlocks: model.snapshot.completedBlocks(at: model.now),
@@ -19,16 +27,8 @@ struct WatchContentView: View {
                         isEnabled: model.snapshot.status == .idle,
                         selectDuration: model.selectDuration
                     )
-
-                    WatchControlsView(
-                        status: model.snapshot.status,
-                        start: model.start,
-                        pause: model.pause,
-                        resume: model.resume,
-                        stop: model.stop
-                    )
                 }
-                .padding(.vertical)
+                .padding(.vertical, 8)
             }
             .navigationTitle("Focus")
         }
