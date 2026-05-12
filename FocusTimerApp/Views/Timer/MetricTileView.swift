@@ -8,7 +8,7 @@ struct MetricTileView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Label(title, systemImage: systemImage)
-                .font(.caption)
+                .font(.callout)
                 .foregroundStyle(.secondary)
 
             Text(value)
@@ -18,6 +18,7 @@ struct MetricTileView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
-        .background(.background, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
+        .accessibilityElement(children: .combine)
     }
 }

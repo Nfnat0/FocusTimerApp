@@ -8,6 +8,7 @@ struct ContentView: View {
             NavigationStack {
                 TimerView()
                     .navigationTitle("Focus Blocks")
+                    .navigationBarTitleDisplayMode(.inline)
             }
             .tabItem {
                 Label("Timer", systemImage: "timer")
@@ -17,6 +18,7 @@ struct ContentView: View {
             NavigationStack {
                 ReportView()
                     .navigationTitle("Report")
+                    .navigationBarTitleDisplayMode(.inline)
             }
             .tabItem {
                 Label("Report", systemImage: "chart.bar")
@@ -26,6 +28,7 @@ struct ContentView: View {
             NavigationStack {
                 HistoryView()
                     .navigationTitle("History")
+                    .navigationBarTitleDisplayMode(.inline)
             }
             .tabItem {
                 Label("History", systemImage: "clock.arrow.circlepath")

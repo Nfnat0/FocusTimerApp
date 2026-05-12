@@ -7,11 +7,11 @@ struct WatchTimerHeaderView: View {
     var body: some View {
         ZStack {
             Circle()
-                .stroke(.quaternary, lineWidth: 10)
+                .stroke(.quaternary, lineWidth: 8)
 
             Circle()
                 .trim(from: 0, to: snapshot.progress(at: now))
-                .stroke(.green, style: StrokeStyle(lineWidth: 10, lineCap: .round))
+                .stroke(tint, style: StrokeStyle(lineWidth: 8, lineCap: .round))
                 .rotationEffect(.degrees(-90))
                 .animation(.smooth(duration: 0.25), value: snapshot.progress(at: now))
 
@@ -21,7 +21,7 @@ struct WatchTimerHeaderView: View {
                     .fontWeight(.semibold)
                     .minimumScaleFactor(0.7)
 
-                Text(snapshot.status.displayName)
+                Label(statusTitle, systemImage: statusImage)
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -29,5 +29,38 @@ struct WatchTimerHeaderView: View {
         }
         .aspectRatio(1, contentMode: .fit)
         .accessibilityElement(children: .combine)
+    }
+
+    private var tint: Color {
+        switch snapshot.status {
+        case .idle:
+            .teal
+        case .running:
+            .mint
+        case .paused:
+            .orange
+        }
+    }
+
+    private var statusTitle: String {
+        switch snapshot.status {
+        case .idle:
+            "Ready"
+        case .running:
+            "Focusing"
+        case .paused:
+            "Paused"
+        }
+    }
+
+    private var statusImage: String {
+        switch snapshot.status {
+        case .idle:
+            "sparkle"
+        case .running:
+            "leaf.fill"
+        case .paused:
+            "pause.fill"
+        }
     }
 }

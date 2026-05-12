@@ -4,40 +4,64 @@ struct ReportView: View {
     @Environment(FocusTimerAppModel.self) private var model
 
     var body: some View {
-        ScrollView {
-            VStack(spacing: 12) {
-                ReportMetricView(
-                    title: "Today Focus Time",
-                    value: TimeFormatting.abbreviated(model.reportSummary.todayFocusSeconds),
-                    systemImage: "sun.max"
-                )
+        let summary = model.reportSummary
 
-                ReportMetricView(
-                    title: "Today Completed Blocks",
-                    value: "\(model.reportSummary.todayCompletedBlocks)",
-                    systemImage: "checkmark.seal"
-                )
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Today")
+                        .font(.title2)
+                        .bold()
+
+                    Text("Current active session included.")
+                        .font(.callout)
+                        .foregroundStyle(.secondary)
+                }
+
+                HStack(spacing: 12) {
+                    ReportMetricView(
+                        title: "Focus Time",
+                        value: TimeFormatting.abbreviated(summary.todayFocusSeconds),
+                        systemImage: "sun.max"
+                    )
+
+                    ReportMetricView(
+                        title: "Blocks",
+                        value: "\(summary.todayCompletedBlocks)",
+                        systemImage: "checkmark.seal"
+                    )
+                }
 
                 ReportMetricView(
                     title: "Last 7 Days",
-                    value: TimeFormatting.abbreviated(model.reportSummary.lastSevenDaysFocusSeconds),
+                    value: TimeFormatting.abbreviated(summary.lastSevenDaysFocusSeconds),
                     systemImage: "calendar.badge.clock"
                 )
 
                 ReportMetricView(
                     title: "All-Time Focus",
-                    value: TimeFormatting.abbreviated(model.reportSummary.allTimeFocusSeconds),
+                    value: TimeFormatting.abbreviated(summary.allTimeFocusSeconds),
                     systemImage: "hourglass"
                 )
 
                 ReportMetricView(
                     title: "All-Time Blocks",
-                    value: "\(model.reportSummary.allTimeCompletedBlocks)",
+                    value: "\(summary.allTimeCompletedBlocks)",
                     systemImage: "square.stack.3d.up"
                 )
             }
             .padding()
         }
-        .background(Color(.systemGroupedBackground))
+        .background {
+            LinearGradient(
+                colors: [
+                    .mint.opacity(0.12),
+                    Color(.systemBackground)
+                ],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+            .ignoresSafeArea()
+        }
     }
 }
