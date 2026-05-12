@@ -1,0 +1,44 @@
+import SwiftUI
+
+struct TimerControlsView: View {
+    let status: TimerStatus
+    let start: () -> Void
+    let pause: () -> Void
+    let resume: () -> Void
+    let stop: () -> Void
+
+    var body: some View {
+        VStack(spacing: 12) {
+            switch status {
+            case .idle:
+                Button("Start", systemImage: "play.fill", action: start)
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .frame(maxWidth: .infinity)
+
+            case .running:
+                Button("Pause", systemImage: "pause.fill", action: pause)
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .frame(maxWidth: .infinity)
+
+                Button("Stop", systemImage: "stop.fill", role: .destructive, action: stop)
+                    .buttonStyle(.bordered)
+                    .controlSize(.large)
+                    .frame(maxWidth: .infinity)
+
+            case .paused:
+                Button("Resume", systemImage: "play.fill", action: resume)
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .frame(maxWidth: .infinity)
+
+                Button("Stop", systemImage: "stop.fill", role: .destructive, action: stop)
+                    .buttonStyle(.bordered)
+                    .controlSize(.large)
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .buttonBorderShape(.capsule)
+    }
+}

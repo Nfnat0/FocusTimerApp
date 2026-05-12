@@ -1,0 +1,714 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift */; };
+		B00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift */; };
+		B00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift */; };
+		B00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift */; };
+		B00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift */; };
+		B00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift */; };
+		B00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift */; };
+		B00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift */; };
+		B00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift */; };
+		B0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift */; };
+		B0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift */; };
+		B0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift */; };
+		B0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift */; };
+		B0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift */; };
+		B0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift */; };
+		B00000000000000000000010 /* FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000010 /* FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift */; };
+		B00000000000000000000011 /* FocusTimerApp/FocusTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* FocusTimerApp/FocusTimerApp.swift */; };
+		B00000000000000000000012 /* FocusTimerApp/FocusTimerAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000012 /* FocusTimerApp/FocusTimerAppModel.swift */; };
+		B00000000000000000000013 /* FocusTimerApp/Views/AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000013 /* FocusTimerApp/Views/AppTab.swift */; };
+		B00000000000000000000014 /* FocusTimerApp/Views/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000014 /* FocusTimerApp/Views/ContentView.swift */; };
+		B00000000000000000000015 /* FocusTimerApp/Views/History/HistoryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000015 /* FocusTimerApp/Views/History/HistoryRowView.swift */; };
+		B00000000000000000000016 /* FocusTimerApp/Views/History/HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000016 /* FocusTimerApp/Views/History/HistoryView.swift */; };
+		B00000000000000000000017 /* FocusTimerApp/Views/Report/ReportMetricView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000017 /* FocusTimerApp/Views/Report/ReportMetricView.swift */; };
+		B00000000000000000000018 /* FocusTimerApp/Views/Report/ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000018 /* FocusTimerApp/Views/Report/ReportView.swift */; };
+		B00000000000000000000019 /* FocusTimerApp/Views/Timer/DurationPresetPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000019 /* FocusTimerApp/Views/Timer/DurationPresetPickerView.swift */; };
+		B0000000000000000000001A /* FocusTimerApp/Views/Timer/MetricTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001A /* FocusTimerApp/Views/Timer/MetricTileView.swift */; };
+		B0000000000000000000001B /* FocusTimerApp/Views/Timer/ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001B /* FocusTimerApp/Views/Timer/ProgressRingView.swift */; };
+		B0000000000000000000001C /* FocusTimerApp/Views/Timer/TimerControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001C /* FocusTimerApp/Views/Timer/TimerControlsView.swift */; };
+		B0000000000000000000001D /* FocusTimerApp/Views/Timer/TimerHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001D /* FocusTimerApp/Views/Timer/TimerHeaderView.swift */; };
+		B0000000000000000000001E /* FocusTimerApp/Views/Timer/TimerStatsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001E /* FocusTimerApp/Views/Timer/TimerStatsRowView.swift */; };
+		B0000000000000000000001F /* FocusTimerApp/Views/Timer/TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001F /* FocusTimerApp/Views/Timer/TimerView.swift */; };
+		B00000000000000000000020 /* FocusTimerShared/Models/DurationPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift */; };
+		B00000000000000000000021 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift */; };
+		B00000000000000000000022 /* FocusTimerShared/Models/TimerStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift */; };
+		B00000000000000000000023 /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift */; };
+		B00000000000000000000024 /* FocusTimerShared/Models/FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift */; };
+		B00000000000000000000025 /* FocusTimerShared/Models/TimerCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift */; };
+		B00000000000000000000026 /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift */; };
+		B00000000000000000000027 /* FocusTimerShared/Models/ReportSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift */; };
+		B00000000000000000000028 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift */; };
+		B00000000000000000000029 /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift */; };
+		B0000000000000000000002A /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift */; };
+		B0000000000000000000002B /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift */; };
+		B0000000000000000000002C /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift */; };
+		B0000000000000000000002D /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift */; };
+		B0000000000000000000002E /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift */; };
+		B0000000000000000000002F /* FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000023 /* FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift */; };
+		B00000000000000000000030 /* FocusTimerWatchApp/FocusTimerWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000024 /* FocusTimerWatchApp/FocusTimerWatchApp.swift */; };
+		B00000000000000000000031 /* FocusTimerWatchApp/Views/WatchContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000025 /* FocusTimerWatchApp/Views/WatchContentView.swift */; };
+		B00000000000000000000032 /* FocusTimerWatchApp/Views/WatchControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000026 /* FocusTimerWatchApp/Views/WatchControlsView.swift */; };
+		B00000000000000000000033 /* FocusTimerWatchApp/Views/WatchDurationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000027 /* FocusTimerWatchApp/Views/WatchDurationPickerView.swift */; };
+		B00000000000000000000034 /* FocusTimerWatchApp/Views/WatchStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000028 /* FocusTimerWatchApp/Views/WatchStatsView.swift */; };
+		B00000000000000000000035 /* FocusTimerWatchApp/Views/WatchTimerHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000029 /* FocusTimerWatchApp/Views/WatchTimerHeaderView.swift */; };
+		B00000000000000000000036 /* FocusTimerWatchApp/WatchAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000002A /* FocusTimerWatchApp/WatchAppModel.swift */; };
+		B00000000000000000000037 /* FocusTimerShared/Models/DurationPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift */; };
+		B00000000000000000000038 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift */; };
+		B00000000000000000000039 /* FocusTimerShared/Models/TimerStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift */; };
+		B0000000000000000000003A /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift */; };
+		B0000000000000000000003B /* FocusTimerShared/Models/FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift */; };
+		B0000000000000000000003C /* FocusTimerShared/Models/TimerCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift */; };
+		B0000000000000000000003D /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift */; };
+		B0000000000000000000003E /* FocusTimerShared/Models/ReportSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift */; };
+		B0000000000000000000003F /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift */; };
+		B00000000000000000000040 /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift */; };
+		B00000000000000000000041 /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift */; };
+		B00000000000000000000042 /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift */; };
+		B00000000000000000000043 /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift */; };
+		B00000000000000000000044 /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift */; };
+		B00000000000000000000045 /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift */; };
+		B00000000000000000000046 /* FocusTimerAppTests/FocusTimerEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000020 /* FocusTimerAppTests/FocusTimerEngineTests.swift */; };
+		B00000000000000000000047 /* FocusTimerAppTests/PersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000021 /* FocusTimerAppTests/PersistenceTests.swift */; };
+		B00000000000000000000048 /* FocusTimerAppTests/ReportCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000022 /* FocusTimerAppTests/ReportCalculatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/DurationPreset.swift; sourceTree = "<group>"; };
+		F00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/FocusOrigin.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/TimerStatus.swift; sourceTree = "<group>"; };
+		F00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/FocusTimerSnapshot.swift; sourceTree = "<group>"; };
+		F00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/FocusSession.swift; sourceTree = "<group>"; };
+		F00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/TimerCommand.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/FocusSyncPayload.swift; sourceTree = "<group>"; };
+		F00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Models/ReportSummary.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Engine/FocusTimerEngineResult.swift; sourceTree = "<group>"; };
+		F0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Engine/FocusTimerEngine.swift; sourceTree = "<group>"; };
+		F0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Persistence/FocusSessionFileStore.swift; sourceTree = "<group>"; };
+		F0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Persistence/ActiveTimerStore.swift; sourceTree = "<group>"; };
+		F0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Persistence/ProcessedCommandStore.swift; sourceTree = "<group>"; };
+		F0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Reports/ReportCalculator.swift; sourceTree = "<group>"; };
+		F0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerShared/Reports/TimeFormatting.swift; sourceTree = "<group>"; };
+		F00000000000000000000010 /* FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* FocusTimerApp/FocusTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/FocusTimerApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000012 /* FocusTimerApp/FocusTimerAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/FocusTimerAppModel.swift; sourceTree = "<group>"; };
+		F00000000000000000000013 /* FocusTimerApp/Views/AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/AppTab.swift; sourceTree = "<group>"; };
+		F00000000000000000000014 /* FocusTimerApp/Views/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/ContentView.swift; sourceTree = "<group>"; };
+		F00000000000000000000015 /* FocusTimerApp/Views/History/HistoryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/History/HistoryRowView.swift; sourceTree = "<group>"; };
+		F00000000000000000000016 /* FocusTimerApp/Views/History/HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/History/HistoryView.swift; sourceTree = "<group>"; };
+		F00000000000000000000017 /* FocusTimerApp/Views/Report/ReportMetricView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Report/ReportMetricView.swift; sourceTree = "<group>"; };
+		F00000000000000000000018 /* FocusTimerApp/Views/Report/ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Report/ReportView.swift; sourceTree = "<group>"; };
+		F00000000000000000000019 /* FocusTimerApp/Views/Timer/DurationPresetPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/DurationPresetPickerView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001A /* FocusTimerApp/Views/Timer/MetricTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/MetricTileView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001B /* FocusTimerApp/Views/Timer/ProgressRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/ProgressRingView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001C /* FocusTimerApp/Views/Timer/TimerControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/TimerControlsView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001D /* FocusTimerApp/Views/Timer/TimerHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/TimerHeaderView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001E /* FocusTimerApp/Views/Timer/TimerStatsRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/TimerStatsRowView.swift; sourceTree = "<group>"; };
+		F0000000000000000000001F /* FocusTimerApp/Views/Timer/TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerApp/Views/Timer/TimerView.swift; sourceTree = "<group>"; };
+		F00000000000000000000020 /* FocusTimerAppTests/FocusTimerEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerAppTests/FocusTimerEngineTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000021 /* FocusTimerAppTests/PersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerAppTests/PersistenceTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000022 /* FocusTimerAppTests/ReportCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerAppTests/ReportCalculatorTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000023 /* FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift; sourceTree = "<group>"; };
+		F00000000000000000000024 /* FocusTimerWatchApp/FocusTimerWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/FocusTimerWatchApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000025 /* FocusTimerWatchApp/Views/WatchContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Views/WatchContentView.swift; sourceTree = "<group>"; };
+		F00000000000000000000026 /* FocusTimerWatchApp/Views/WatchControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Views/WatchControlsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000027 /* FocusTimerWatchApp/Views/WatchDurationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Views/WatchDurationPickerView.swift; sourceTree = "<group>"; };
+		F00000000000000000000028 /* FocusTimerWatchApp/Views/WatchStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Views/WatchStatsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000029 /* FocusTimerWatchApp/Views/WatchTimerHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/Views/WatchTimerHeaderView.swift; sourceTree = "<group>"; };
+		F0000000000000000000002A /* FocusTimerWatchApp/WatchAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerWatchApp/WatchAppModel.swift; sourceTree = "<group>"; };
+		F0000000000000000000002B /* FocusTimerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusTimerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0000000000000000000002C /* FocusTimerWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusTimerWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0000000000000000000002D /* FocusTimerAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FocusTimerAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		400000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		700000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000003 /* FocusTimerShared */,
+				700000000000000000000004 /* FocusTimerApp */,
+				700000000000000000000005 /* FocusTimerWatchApp */,
+				700000000000000000000006 /* FocusTimerAppTests */,
+				700000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		700000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F0000000000000000000002B /* FocusTimerApp.app */,
+				F0000000000000000000002C /* FocusTimerWatchApp.app */,
+				F0000000000000000000002D /* FocusTimerAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		700000000000000000000003 /* FocusTimerShared */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift */,
+				F00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift */,
+				F00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift */,
+				F00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift */,
+				F00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift */,
+				F00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift */,
+				F00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift */,
+				F00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift */,
+				F00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift */,
+				F0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift */,
+				F0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift */,
+				F0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift */,
+				F0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift */,
+				F0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift */,
+				F0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift */,
+			);
+			name = FocusTimerShared;
+			sourceTree = "<group>";
+		};
+		700000000000000000000004 /* FocusTimerApp */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000010 /* FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift */,
+				F00000000000000000000011 /* FocusTimerApp/FocusTimerApp.swift */,
+				F00000000000000000000012 /* FocusTimerApp/FocusTimerAppModel.swift */,
+				F00000000000000000000013 /* FocusTimerApp/Views/AppTab.swift */,
+				F00000000000000000000014 /* FocusTimerApp/Views/ContentView.swift */,
+				F00000000000000000000015 /* FocusTimerApp/Views/History/HistoryRowView.swift */,
+				F00000000000000000000016 /* FocusTimerApp/Views/History/HistoryView.swift */,
+				F00000000000000000000017 /* FocusTimerApp/Views/Report/ReportMetricView.swift */,
+				F00000000000000000000018 /* FocusTimerApp/Views/Report/ReportView.swift */,
+				F00000000000000000000019 /* FocusTimerApp/Views/Timer/DurationPresetPickerView.swift */,
+				F0000000000000000000001A /* FocusTimerApp/Views/Timer/MetricTileView.swift */,
+				F0000000000000000000001B /* FocusTimerApp/Views/Timer/ProgressRingView.swift */,
+				F0000000000000000000001C /* FocusTimerApp/Views/Timer/TimerControlsView.swift */,
+				F0000000000000000000001D /* FocusTimerApp/Views/Timer/TimerHeaderView.swift */,
+				F0000000000000000000001E /* FocusTimerApp/Views/Timer/TimerStatsRowView.swift */,
+				F0000000000000000000001F /* FocusTimerApp/Views/Timer/TimerView.swift */,
+			);
+			name = FocusTimerApp;
+			sourceTree = "<group>";
+		};
+		700000000000000000000005 /* FocusTimerWatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000023 /* FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift */,
+				F00000000000000000000024 /* FocusTimerWatchApp/FocusTimerWatchApp.swift */,
+				F00000000000000000000025 /* FocusTimerWatchApp/Views/WatchContentView.swift */,
+				F00000000000000000000026 /* FocusTimerWatchApp/Views/WatchControlsView.swift */,
+				F00000000000000000000027 /* FocusTimerWatchApp/Views/WatchDurationPickerView.swift */,
+				F00000000000000000000028 /* FocusTimerWatchApp/Views/WatchStatsView.swift */,
+				F00000000000000000000029 /* FocusTimerWatchApp/Views/WatchTimerHeaderView.swift */,
+				F0000000000000000000002A /* FocusTimerWatchApp/WatchAppModel.swift */,
+			);
+			name = FocusTimerWatchApp;
+			sourceTree = "<group>";
+		};
+		700000000000000000000006 /* FocusTimerAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000020 /* FocusTimerAppTests/FocusTimerEngineTests.swift */,
+				F00000000000000000000021 /* FocusTimerAppTests/PersistenceTests.swift */,
+				F00000000000000000000022 /* FocusTimerAppTests/ReportCalculatorTests.swift */,
+			);
+			name = FocusTimerAppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		300000000000000000000001 /* FocusTimerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 500000000000000000000002 /* Build configuration list for PBXNativeTarget "FocusTimerApp" */;
+			buildPhases = (
+				400000000000000000000004 /* Sources */,
+				400000000000000000000001 /* Frameworks */,
+				400000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusTimerApp;
+			productName = FocusTimerApp;
+			productReference = F0000000000000000000002B /* FocusTimerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		300000000000000000000002 /* FocusTimerWatchApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 500000000000000000000003 /* Build configuration list for PBXNativeTarget "FocusTimerWatchApp" */;
+			buildPhases = (
+				400000000000000000000005 /* Sources */,
+				400000000000000000000002 /* Frameworks */,
+				400000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusTimerWatchApp;
+			productName = FocusTimerWatchApp;
+			productReference = F0000000000000000000002C /* FocusTimerWatchApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		300000000000000000000003 /* FocusTimerAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 500000000000000000000004 /* Build configuration list for PBXNativeTarget "FocusTimerAppTests" */;
+			buildPhases = (
+				400000000000000000000006 /* Sources */,
+				400000000000000000000003 /* Frameworks */,
+				400000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusTimerAppTests;
+			productName = FocusTimerAppTests;
+			productReference = F0000000000000000000002D /* FocusTimerAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		800000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					300000000000000000000001 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					300000000000000000000002 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					300000000000000000000003 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = 300000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 500000000000000000000001 /* Build configuration list for PBXProject "FocusTimerApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 700000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 700000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				300000000000000000000001 /* FocusTimerApp */,
+				300000000000000000000002 /* FocusTimerWatchApp */,
+				300000000000000000000003 /* FocusTimerAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		400000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		400000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* FocusTimerShared/Models/DurationPreset.swift in Sources */,
+				B00000000000000000000002 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */,
+				B00000000000000000000003 /* FocusTimerShared/Models/TimerStatus.swift in Sources */,
+				B00000000000000000000004 /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */,
+				B00000000000000000000005 /* FocusTimerShared/Models/FocusSession.swift in Sources */,
+				B00000000000000000000006 /* FocusTimerShared/Models/TimerCommand.swift in Sources */,
+				B00000000000000000000007 /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */,
+				B00000000000000000000008 /* FocusTimerShared/Models/ReportSummary.swift in Sources */,
+				B00000000000000000000009 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */,
+				B0000000000000000000000A /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */,
+				B0000000000000000000000B /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */,
+				B0000000000000000000000C /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */,
+				B0000000000000000000000D /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */,
+				B0000000000000000000000E /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */,
+				B0000000000000000000000F /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */,
+				B00000000000000000000010 /* FocusTimerApp/Connectivity/PhoneConnectivityBridge.swift in Sources */,
+				B00000000000000000000011 /* FocusTimerApp/FocusTimerApp.swift in Sources */,
+				B00000000000000000000012 /* FocusTimerApp/FocusTimerAppModel.swift in Sources */,
+				B00000000000000000000013 /* FocusTimerApp/Views/AppTab.swift in Sources */,
+				B00000000000000000000014 /* FocusTimerApp/Views/ContentView.swift in Sources */,
+				B00000000000000000000015 /* FocusTimerApp/Views/History/HistoryRowView.swift in Sources */,
+				B00000000000000000000016 /* FocusTimerApp/Views/History/HistoryView.swift in Sources */,
+				B00000000000000000000017 /* FocusTimerApp/Views/Report/ReportMetricView.swift in Sources */,
+				B00000000000000000000018 /* FocusTimerApp/Views/Report/ReportView.swift in Sources */,
+				B00000000000000000000019 /* FocusTimerApp/Views/Timer/DurationPresetPickerView.swift in Sources */,
+				B0000000000000000000001A /* FocusTimerApp/Views/Timer/MetricTileView.swift in Sources */,
+				B0000000000000000000001B /* FocusTimerApp/Views/Timer/ProgressRingView.swift in Sources */,
+				B0000000000000000000001C /* FocusTimerApp/Views/Timer/TimerControlsView.swift in Sources */,
+				B0000000000000000000001D /* FocusTimerApp/Views/Timer/TimerHeaderView.swift in Sources */,
+				B0000000000000000000001E /* FocusTimerApp/Views/Timer/TimerStatsRowView.swift in Sources */,
+				B0000000000000000000001F /* FocusTimerApp/Views/Timer/TimerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000020 /* FocusTimerShared/Models/DurationPreset.swift in Sources */,
+				B00000000000000000000021 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */,
+				B00000000000000000000022 /* FocusTimerShared/Models/TimerStatus.swift in Sources */,
+				B00000000000000000000023 /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */,
+				B00000000000000000000024 /* FocusTimerShared/Models/FocusSession.swift in Sources */,
+				B00000000000000000000025 /* FocusTimerShared/Models/TimerCommand.swift in Sources */,
+				B00000000000000000000026 /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */,
+				B00000000000000000000027 /* FocusTimerShared/Models/ReportSummary.swift in Sources */,
+				B00000000000000000000028 /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */,
+				B00000000000000000000029 /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */,
+				B0000000000000000000002A /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */,
+				B0000000000000000000002B /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */,
+				B0000000000000000000002C /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */,
+				B0000000000000000000002D /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */,
+				B0000000000000000000002E /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */,
+				B0000000000000000000002F /* FocusTimerWatchApp/Connectivity/WatchConnectivityBridge.swift in Sources */,
+				B00000000000000000000030 /* FocusTimerWatchApp/FocusTimerWatchApp.swift in Sources */,
+				B00000000000000000000031 /* FocusTimerWatchApp/Views/WatchContentView.swift in Sources */,
+				B00000000000000000000032 /* FocusTimerWatchApp/Views/WatchControlsView.swift in Sources */,
+				B00000000000000000000033 /* FocusTimerWatchApp/Views/WatchDurationPickerView.swift in Sources */,
+				B00000000000000000000034 /* FocusTimerWatchApp/Views/WatchStatsView.swift in Sources */,
+				B00000000000000000000035 /* FocusTimerWatchApp/Views/WatchTimerHeaderView.swift in Sources */,
+				B00000000000000000000036 /* FocusTimerWatchApp/WatchAppModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		400000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000037 /* FocusTimerShared/Models/DurationPreset.swift in Sources */,
+				B00000000000000000000038 /* FocusTimerShared/Models/FocusOrigin.swift in Sources */,
+				B00000000000000000000039 /* FocusTimerShared/Models/TimerStatus.swift in Sources */,
+				B0000000000000000000003A /* FocusTimerShared/Models/FocusTimerSnapshot.swift in Sources */,
+				B0000000000000000000003B /* FocusTimerShared/Models/FocusSession.swift in Sources */,
+				B0000000000000000000003C /* FocusTimerShared/Models/TimerCommand.swift in Sources */,
+				B0000000000000000000003D /* FocusTimerShared/Models/FocusSyncPayload.swift in Sources */,
+				B0000000000000000000003E /* FocusTimerShared/Models/ReportSummary.swift in Sources */,
+				B0000000000000000000003F /* FocusTimerShared/Engine/FocusTimerEngineResult.swift in Sources */,
+				B00000000000000000000040 /* FocusTimerShared/Engine/FocusTimerEngine.swift in Sources */,
+				B00000000000000000000041 /* FocusTimerShared/Persistence/FocusSessionFileStore.swift in Sources */,
+				B00000000000000000000042 /* FocusTimerShared/Persistence/ActiveTimerStore.swift in Sources */,
+				B00000000000000000000043 /* FocusTimerShared/Persistence/ProcessedCommandStore.swift in Sources */,
+				B00000000000000000000044 /* FocusTimerShared/Reports/ReportCalculator.swift in Sources */,
+				B00000000000000000000045 /* FocusTimerShared/Reports/TimeFormatting.swift in Sources */,
+				B00000000000000000000046 /* FocusTimerAppTests/FocusTimerEngineTests.swift in Sources */,
+				B00000000000000000000047 /* FocusTimerAppTests/PersistenceTests.swift in Sources */,
+				B00000000000000000000048 /* FocusTimerAppTests/ReportCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		600000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		600000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		600000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focus Blocks";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		600000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focus Blocks";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		600000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focus Blocks";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.FocusTimerApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerApp.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		600000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focus Blocks";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.FocusTimerApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerApp.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		600000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		600000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3Z2GBKFGF5;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nf.FocusTimerAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		500000000000000000000001 /* Build configuration list for PBXProject "FocusTimerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000001 /* Debug */,
+				600000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		500000000000000000000002 /* Build configuration list for PBXNativeTarget "FocusTimerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000003 /* Debug */,
+				600000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		500000000000000000000003 /* Build configuration list for PBXNativeTarget "FocusTimerWatchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000005 /* Debug */,
+				600000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		500000000000000000000004 /* Build configuration list for PBXNativeTarget "FocusTimerAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000007 /* Debug */,
+				600000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 800000000000000000000001 /* Project object */;
+}
