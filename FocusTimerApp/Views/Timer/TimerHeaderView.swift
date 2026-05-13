@@ -3,6 +3,9 @@ import SwiftUI
 struct TimerHeaderView: View {
     let snapshot: FocusTimerSnapshot
     let now: Date
+    var ringMaximumSize: CGFloat? = nil
+
+    @ScaledMetric(relativeTo: .largeTitle) private var timeFontSize = 64
 
     var body: some View {
         VStack(spacing: 14) {
@@ -11,18 +14,18 @@ struct TimerHeaderView: View {
                 tint: tint
             ) {
                 VStack(spacing: 8) {
-                    Text(TimeFormatting.digital(snapshot.remainingSeconds(at: now)))
-                        .font(.largeTitle.monospacedDigit())
-                        .fontWeight(.semibold)
-                        .minimumScaleFactor(0.7)
-                        .accessibilityLabel("Remaining time \(TimeFormatting.digital(snapshot.remainingSeconds(at: now)))")
-
                     Label(statusTitle, systemImage: statusImage)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+
+                    Text(TimeFormatting.digital(snapshot.remainingSeconds(at: now)))
+                        .font(.system(size: timeFontSize, weight: .semibold, design: .rounded).monospacedDigit())
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                        .accessibilityLabel("Remaining time \(TimeFormatting.digital(snapshot.remainingSeconds(at: now)))")
                 }
             }
-            .frame(maxWidth: 168)
+            .frame(maxWidth: ringMaximumSize ?? .infinity)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 12)
